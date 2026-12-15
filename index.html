@@ -389,13 +389,15 @@
 
     /* Keep the expanded portfolio navigation usable on narrow screens. */
     @media(max-width:750px){.site-header .nav{padding:10px 0;gap:12px}.site-header .nav-links{flex-wrap:wrap;justify-content:flex-end;gap:8px 12px}.site-header .brand>span:last-child{display:none}.site-header .monogram{flex-shrink:0}.site-header .nav-contact{white-space:nowrap}}
-  </style>
+  
+.resume-menu{position:relative;font-size:13px;font-weight:700;letter-spacing:.02em}.resume-menu summary{cursor:pointer;list-style:none;white-space:nowrap}.resume-menu summary::-webkit-details-marker{display:none}.resume-menu summary:focus-visible{outline:3px solid var(--teal);outline-offset:4px}.resume-options{position:absolute;right:0;top:calc(100% + 12px);width:max-content;max-width:calc(100vw - 36px);background:var(--paper);border:1px solid var(--stroke);border-radius:12px;padding:6px;box-shadow:0 12px 30px rgba(68,16,47,.13);z-index:25}.resume-options a{display:block;padding:10px 13px;border-radius:7px}.resume-options a:hover,.resume-options a:focus-visible{background:var(--cream)}@media(max-width:750px){.resume-menu{font-size:12px}}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
   <header class="site-header"><nav class="container nav" aria-label="Main navigation">
     <a class="brand" href="#top" aria-label="Michelle Weiner, back to top"><span class="monogram" aria-hidden="true">mw</span><span>Michelle Weiner</span></a>
-    <div class="nav-links"><a href="#work">UX Design</a><a href="video.html">Video Editing</a><a href="#about">About</a><a href="resume.html">Résumé</a><a class="nav-contact" href="#contact">Let's talk ↗</a></div>
+    <div class="nav-links"><a href="#work">UX Design</a><a href="video.html">Video Editing</a><a href="#about">About</a><details class="resume-menu"><summary>Résumé <span aria-hidden="true">▾</span></summary><div class="resume-options"><a href="video-resume.html">Video Editing Résumé</a><a href="resume.html">UX/UI Design Résumé</a></div></details><a class="nav-contact" href="#contact">Let's talk ↗</a></div>
   </nav></header>
   <main id="main">
     <section class="hero" id="top"><div class="container"><div class="hero-copy">
