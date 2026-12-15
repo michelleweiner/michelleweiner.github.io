@@ -32,13 +32,15 @@ h1{font-size:clamp(57px,8vw,108px);line-height:1.1;margin:26px 0 25px;max-width:
 .contact{border-top:1px solid var(--stroke);padding:62px 0 76px}.contact h2{font-size:clamp(36px,5.4vw,64px);line-height:1.16;margin:16px 0}.contact p{color:var(--muted);max-width:580px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:20px;background:var(--teal);color:white;padding:13px 22px;border-radius:100px;font-weight:700;font-size:14px;text-decoration:none}.btn:hover{background:var(--wine)}
 footer{border-top:1px solid var(--stroke);padding:25px 0;font-size:12px;color:var(--muted)}footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 @media(max-width:750px){.container{width:calc(100% - 36px)}.nav{padding:12px 0;gap:12px}.brand{gap:8px}.brand>span:last-child{display:none}.monogram{width:42px;height:42px;font-size:24px}.nav-links{gap:12px;justify-content:flex-end}.nav-links a{font-size:12px}.nav-contact{padding:5px 10px}.hero{padding:55px 0 35px}.showcase{padding-bottom:55px}.player{padding:6px;border-radius:12px}.embed{border-radius:6px}.contact{padding:45px 0 56px}}
+
+.resume-menu{position:relative;font-size:13px;font-weight:700;letter-spacing:.02em}.resume-menu summary{cursor:pointer;list-style:none;white-space:nowrap}.resume-menu summary::-webkit-details-marker{display:none}.resume-menu summary:focus-visible{outline:3px solid var(--teal);outline-offset:4px}.resume-options{position:absolute;right:0;top:calc(100% + 12px);width:max-content;max-width:calc(100vw - 36px);background:var(--paper);border:1px solid var(--stroke);border-radius:12px;padding:6px;box-shadow:0 12px 30px rgba(68,16,47,.13);z-index:25}.resume-options a{display:block;padding:10px 13px;border-radius:7px}.resume-options a:hover,.resume-options a:focus-visible{background:var(--cream)}@media(max-width:750px){.resume-menu{font-size:12px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site-header"><nav class="container nav" aria-label="Main navigation">
 <a class="brand" href="index.html" aria-label="Michelle Weiner, home"><span class="monogram" aria-hidden="true">mw</span><span>Michelle Weiner</span></a>
-<div class="nav-links"><a href="index.html#work">UX Design</a><a href="video.html" aria-current="page">Video Editing</a><a href="index.html#about">About</a><a href="resume.html">Résumé</a><a class="nav-contact" href="index.html#contact">Let's talk ↗</a></div>
+<div class="nav-links"><a href="index.html#work">UX Design</a><a href="video.html" aria-current="page">Video Editing</a><a href="index.html#about">About</a><details class="resume-menu"><summary>Résumé <span aria-hidden="true">▾</span></summary><div class="resume-options"><a href="video-resume.html">Video Editing Résumé</a><a href="resume.html">UX/UI Design Résumé</a></div></details><a class="nav-contact" href="index.html#contact">Let's talk ↗</a></div>
 </nav></header>
 <main id="main">
 <section class="hero"><div class="container">
@@ -51,7 +53,7 @@ footer{border-top:1px solid var(--stroke);padding:25px 0;font-size:12px;color:va
 <div class="player"><div class="embed"><iframe src="https://vimeo.com/showcase/10250336/embed2" title="Michelle Weiner — selected video work" allow="autoplay; fullscreen; picture-in-picture; gyroscope; accelerometer; clipboard-write; encrypted-media; web-share" allowfullscreen></iframe></div></div>
 <div class="player-caption"><p>Browse my collection of selected editing projects.</p><a class="underlink" href="https://vimeo.com/showcase/10250336" target="_blank" rel="noopener noreferrer">View showcase on Vimeo ↗</a></div>
 </div></section>
-<section class="contact"><div class="container"><div class="kicker">Let's collaborate</div><h2>Every story starts somewhere.</h2><p>Interested in working together on a video, creative project, or digital experience? I'd love to hear from you.</p><a class="btn" href="index.html#contact">Get in touch ↗</a></div></section>
+<section class="contact"><div class="container"><div class="kicker">Let's collaborate</div><h2>Every story starts somewhere.</h2><p>Interested in working together on a video, creative project, or digital experience? I'd love to hear from you.</p><a class="btn" href="index.html#contact">Get in touch ↗</a> <a class="underlink" style="margin-left:12px" href="video-resume.html">View video editing résumé ↗</a></div></section>
 </main>
 <footer><div class="container"><span>© 2026 Michelle Weiner</span><span>Designed with curiosity and care.</span></div></footer>
 </body>
